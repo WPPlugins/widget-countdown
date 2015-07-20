@@ -1,10 +1,10 @@
 === WordPress Countdown plugin ===
 Contributors: wpdevart
 Donate link: http://wpdevart.com/wordpress-countdown-plugin
-Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown,
+Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown,
 Requires at least: 3.4.0
 Tested up to: 4.2.2
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -12,12 +12,12 @@ WordPress Countdown plugin is an nice tool to create and insert countdown timers
 
 == Description ==
 
-Our Countdown plugin allow website owners to create nice and functional Countdown timer just in a few minutes. This is the best way to create beautiful Countdown for your users.
+Our WordPress Countdown plugin allow website owners to create nice and functional Countdown timer just in a few minutes. This is the best way to create beautiful Countdown for your users.
 You can use our Countdown timer in your posts/pages and widgets. It's very easy to use and there isn't any need of coding knowledge for creating Countdowns.
 
 ### View our WordPress Countdown plugin Demo page: 
 
-[Countdown Demo](http://demo.wpdevart.com/wordpress-countdown-demo)
+[Countdown Demo Page](http://demo.wpdevart.com/wordpress-countdown-demo)
 
 WordPress Countdown plugin have useful features. 
 
@@ -60,7 +60,7 @@ You can upgrade WordPress Countdown plugin to [WordPress Countdown Pro](http://w
 
 ### If you found any bug in our WordPress Countdown plugin or have a question contact us at support@wpdevart.com.
 
-We recommend you to take a look for this useful plugins - [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](http://wpdevart.com/wordpress-facebook-like-box-plugin),  [WordPress Lightbox](https://wordpress.org/plugins/wp-lightbox-2), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page) .
+We recommend you to take a look for this useful plugins - [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](https://wordpress.org/plugins/like-box),  [WordPress Lightbox](https://wordpress.org/plugins/wp-lightbox-2), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page) .
 
 == Installation ==
 
@@ -76,7 +76,7 @@ Installing the **WordPress Countdown plugin**
 	  
 That's all, now you can create and insert Countdown timers into your pages/posts and widgets. If any problem occurs, contact us at [support@wpdevart.com](mailto:support@wpdevart.com).
 
-Also, we recommend you to take a look for this useful plugins - [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](http://wpdevart.com/wordpress-facebook-like-box-plugin),  [Lightbox WordPress](https://wordpress.org/plugins/wp-lightbox-2), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page) .
+Also, we recommend you to take a look for this useful plugins - [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](https://wordpress.org/plugins/like-box),  [Lightbox WordPress](https://wordpress.org/plugins/wp-lightbox-2), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page) .
 
 == Frequently Asked Questions ==
 
@@ -91,7 +91,7 @@ After you installed the Countdown plugin you can go to your pages/posts and just
 After you installed the plugin you need to check your widgets page(Appearance>Widgets) and then drag and drop "WordPress Countdown plugin" widget into your sidebar.
 After that set your Countdown timer options. Now your Countdown widget is ready.
 
-Dear users, we also recommend you to take a look for this useful plugins - [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](http://wpdevart.com/wordpress-facebook-like-box-plugin),  [Lightbox WordPress](https://wordpress.org/plugins/wp-lightbox-2), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page) .
+Dear users, we also recommend you to take a look for this useful plugins - [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](https://wordpress.org/plugins/like-box),  [Lightbox WordPress](https://wordpress.org/plugins/wp-lightbox-2), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page) .
 
 == Screenshots ==
 
@@ -107,21 +107,25 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 *  Initial version.
 
+= 1.0.1 =
+
+*  Bug fixed on version 1.0.1 .
+
 == Wordpress Countdown step by step guide ==
 
 ### WordPress Countdown plugin options
 
-*   Day field text - Type here Day field text.
-*   Hour field text - Type here Hour field text.
-*   Minute field text - Type here Minute field text.
-*   Second field text - Type here Second field text.
+*   Day field text - Type here text for Day field.
+*   Hour field text - Type here text for Hour field.
+*   Minute field text - Type here text for Minute field.
+*   Second field text - Type here text for Second field.
 *   Countdown expire time - Type the Countdown expire time.
 *   After Countdown expired - Select the action after Countdown time expired.
 *   Message after countdown expired - Type the message after countdown expired. 
 *   Countdown timer position - Select the Countdown position.
 *   Distance from top - Type the Countdown distance from top.
 *   Distance from bottom - Type the Countdown distance from bottom.
-*   Countdown timer Buttons type - Select the Countdown buttons type.
+*   Countdown timer Buttons type - Select the Countdown timer buttons type.
 *   Countdown timer text color - Choose the Countdown text color.
 *   Countdown timer background color - Choose the Countdown background color.
 *   Countdown timer Size - Type the Countdown size.
@@ -140,4 +144,4 @@ After installation activate the plugin, then go to your pages/posts and just cli
 After installation activate the plugin, then check your widgets page(Appearance>Widgets) and then drag and drop "WordPress Countdown plugin" widget into your sidebar.
 After that set your Countdown timer options. That's all.
 
-We recommend you to take a look for this useful plugins - [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](http://wpdevart.com/wordpress-facebook-like-box-plugin),  [Lightbox WordPress](https://wordpress.org/plugins/wp-lightbox-2), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page) .
+We recommend you to take a look for this useful plugins - [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](https://wordpress.org/plugins/like-box),  [Lightbox WordPress](https://wordpress.org/plugins/wp-lightbox-2), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page) .
