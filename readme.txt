@@ -1,11 +1,11 @@
 === WordPress Countdown plugin ===
 Contributors: wpdevart
 Donate link: http://wpdevart.com/wordpress-countdown-plugin
-Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown,
+Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown,
 Requires at least: 3.4.0
-Tested up to: 4.2.2
-Stable tag: 1.0.1
-License: GPLv2 or later
+Tested up to: 4.2.3
+Stable tag: 1.0.2
+License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
 WordPress Countdown plugin is an nice tool to create and insert countdown timers into your posts/pages and widgets. 
@@ -17,7 +17,7 @@ You can use our Countdown timer in your posts/pages and widgets. It's very easy 
 
 ### View our WordPress Countdown plugin Demo page: 
 
-[Countdown Demo Page](http://demo.wpdevart.com/wordpress-countdown-demo)
+[Countdown Demo](http://demo.wpdevart.com/wordpress-countdown-demo)
 
 WordPress Countdown plugin have useful features. 
 
@@ -115,17 +115,17 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 ### WordPress Countdown plugin options
 
-*   Day field text - Type here text for Day field.
-*   Hour field text - Type here text for Hour field.
-*   Minute field text - Type here text for Minute field.
-*   Second field text - Type here text for Second field.
+*   Day field text - Type here Day field text.
+*   Hour field text - Type here Hour field text.
+*   Minute field text - Type here Minute field text.
+*   Second field text - Type here Second field text.
 *   Countdown expire time - Type the Countdown expire time.
 *   After Countdown expired - Select the action after Countdown time expired.
 *   Message after countdown expired - Type the message after countdown expired. 
 *   Countdown timer position - Select the Countdown position.
 *   Distance from top - Type the Countdown distance from top.
 *   Distance from bottom - Type the Countdown distance from bottom.
-*   Countdown timer Buttons type - Select the Countdown timer buttons type.
+*   Countdown timer Buttons type - Select the Countdown buttons type.
 *   Countdown timer text color - Choose the Countdown text color.
 *   Countdown timer background color - Choose the Countdown background color.
 *   Countdown timer Size - Type the Countdown size.
