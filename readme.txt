@@ -4,7 +4,7 @@ Donate link: http://wpdevart.com/wordpress-countdown-plugin
 Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown,
 Requires at least: 3.3.0
 Tested up to: 4.2.3
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -19,7 +19,7 @@ You can use our Countdown timer in your posts/pages and widgets. It's very easy 
 
 [Countdown Demo](http://demo.wpdevart.com/wordpress-countdown-demo)
 
-WordPress Countdown plugin have useful features. 
+Our WordPress Countdown plugin have a lot of useful features that you will like. 
 
 ### Features of WordPress Countdown plugin
 
@@ -119,13 +119,13 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 *  Bug fixed on version 1.0.3 .
 
-= 1.0.4 =
+= 1.0.6 =
 
-*  Corrected some mistakes in code .
+*  Added featured plugin .
 
-= 1.0.5 =
+= 1.0.7 =
 
-*  Bug fixed.
+*  Bugs fixed.
 
 == Wordpress Countdown step by step guide ==
 
@@ -153,7 +153,7 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 ### Adding WordPress Countdown timer in your pages/posts
 
-After installation activate the plugin, then go to your pages/posts and just click on Countdown shortcode button and add Countdown timer for your pages/posts.
+Activate the plugin after installation, then go to your pages/posts and just click on Countdown shortcode button and add Countdown timer for your pages/posts.
 
 ### Adding WordPress Countdown timer to your sidebar
 
