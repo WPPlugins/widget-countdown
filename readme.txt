@@ -1,10 +1,10 @@
 === WordPress Countdown plugin ===
 Contributors: wpdevart
 Donate link: http://wpdevart.com/wordpress-countdown-plugin
-Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown, admin
+Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown
 Requires at least: 3.3.0
 Tested up to: 4.2.3
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -142,6 +142,10 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 = 1.1.1 =
 
 *  edited some text.
+
+= 1.1.2 =
+
+*  made some corrections.
 
 == Wordpress Countdown step by step guide ==
 
