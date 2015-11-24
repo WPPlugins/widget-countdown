@@ -1,5 +1,5 @@
 <?php 
-/*############################### COUNTDOWN WIDGET CODE ###############################################*/
+/*############################### COUNTDOWN WIDGET PLUGIN CODE ###############################################*/
 class wpdevart_countdown extends WP_Widget {
 	private static $id_for_content=0;
 	// Constructor //	
