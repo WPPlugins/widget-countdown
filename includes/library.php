@@ -1,5 +1,5 @@
 <?php
-/*############################### COUNTDOWN LIBRARY CODE ###############################################*/
+/*############################### COUNTDOWN PLUGIN LIBRARY CODE ###############################################*/
 class wpdevart_countdown_setting{
 	public static $list_of_animations=array('bounce','flash','pulse','rubberBand','shake','swing','tada','wobble','bounceIn','bounceInDown','bounceInLeft','bounceInRight','bounceInUp','fadeIn','fadeInDown','fadeInDownBig','fadeInLeft','fadeInLeftBig','fadeInRight','fadeInRightBig','fadeInUp','fadeInUpBig','flip','flipInX','flipInY','lightSpeedIn','rotateIn','rotateInDownLeft','rotateInDownRight','rotateInUpLeft','rotateInUpRight','rollIn','zoomIn','zoomInDown','zoomInLeft','zoomInRight','zoomInUp');
 	public static function get_animations_type_array($animation=''){
