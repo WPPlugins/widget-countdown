@@ -24,7 +24,7 @@ class wpdevart_countdown_front_end{
 		add_action('wp_head',array($this,'generete_front_javascript'));
 		// add shortcode
 		add_shortcode( 'wpdevart_countdown', array($this,'wpdevart_wpdevart_countdown_shortcode') );
-		//for updated parametrs
+		//for updated parameters
 		
 	}
 	/*###################### Scripts and Styles for countdown ##################*/

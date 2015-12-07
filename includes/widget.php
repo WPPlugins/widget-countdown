@@ -15,7 +15,7 @@ class wpdevart_countdown extends WP_Widget {
 		self::$id_for_content++;
 		extract( $args );
 		$title = $instance['title'];    
-		// Before widget //
+		// Before widget code //
 		echo $before_widget;
 		
 		// Title of widget //

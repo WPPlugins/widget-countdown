@@ -1,10 +1,10 @@
 === WordPress Countdown plugin ===
 Contributors: wpdevart
 Donate link: http://wpdevart.com/wordpress-countdown-plugin
-Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown, lightbox
+Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown, upcoming
 Requires at least: 3.3.0
 Tested up to: 4.2.3
-Stable tag: 1.1.5
+Stable tag: 1.1.6
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -159,6 +159,10 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 *  fixed notices.
 
+= 1.1.6 =
+
+*  Edit some scripts.
+
 == Wordpress Countdown step by step guide ==
 
 ### WordPress Countdown plugin options
@@ -179,7 +183,7 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 *   Countdown timer Size - Type the Countdown size.
 *   Countdown timer border width - Type the Countdown border width.
 *   Countdown timer border radius - Type the Countdown border radius.
-*   Countdown timer font-size - Type the Countdown text font-size.
+*   Countdown timer font-size - Type the Countdown texts font-size.
 *   Countdown timer Font family - Choose the Countdown Font family.
 *   Countdown animation type - Choose the Countdown animation type you need.
 
