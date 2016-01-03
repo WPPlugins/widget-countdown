@@ -434,6 +434,12 @@ die;
 						'title'			=>	'WordPress Countdown plugin',
 						'description'	=>	'WordPress Countdown plugin is an nice tool to create and insert countdown timers into your posts/pages and widgets.'
 						),
+			'lightbox'=>array(
+						'image_url'		=>	$this->plugin_url.'images/featured_plugins/lightbox.png',
+						'site_url'		=>	'http://wpdevart.com/wordpress-lightbox-plugin',
+						'title'			=>	'WordPress Lightbox plugin',
+						'description'	=>	'WordPress lightbox plugin is an high customizable and responsive product for displaying images and videos in popup.'
+						),
 			'facebook'=>array(
 						'image_url'		=>	$this->plugin_url.'images/featured_plugins/facebook.jpg',
 						'site_url'		=>	'http://wpdevart.com/wordpress-facebook-like-box-plugin',
