@@ -23,7 +23,7 @@ class wpdevart_countdown_admin_menu{
 		add_action( 'wp_ajax_wpdevart_countdown_page_save', array($this,'save_in_databese') );
 		add_action( 'wp_ajax_wpdevart_countdown_send_mail', array($this,'sending_mail') );
 	}
-	/*############################### post page insert button  ########################################*/
+	/*############################### Post/Page insert button  ########################################*/
 	public function wpdevart_countdown_button($context) {
 	  
 	  $img = $this->plugin_url. 'images/post_button.jpg';

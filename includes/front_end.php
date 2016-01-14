@@ -14,20 +14,20 @@ class wpdevart_countdown_front_end{
 	function __construct($params){
 		
 		$this->databese_parametrs=$params['databese_parametrs'];
-		//if plugin url doesn't come in parent class
+		//If plugin url doesn't come in parent class
 		if(isset($params['plugin_url']))
 			$this->plugin_url=$params['plugin_url'];
 		else
 			$this->plugin_url=trailingslashit(dirname(plugins_url('',__FILE__)));
 
-		//hooks for popup iframe
+		//Hooks for popup iframe
 		add_action('wp_head',array($this,'generete_front_javascript'));
-		// add shortcode
+		// Add shortcode
 		add_shortcode( 'wpdevart_countdown', array($this,'wpdevart_wpdevart_countdown_shortcode') );
-		//for updated parameters
+		//For updated parameters
 		
 	}
-	/*###################### Scripts and Styles for countdown ##################*/
+	/*###################### Scripts and Styles for Countdown ##################*/
 	public function generete_front_javascript(){
 		
 		wp_enqueue_script('countdown-front-end');
