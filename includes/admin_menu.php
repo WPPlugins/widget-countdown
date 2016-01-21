@@ -16,7 +16,7 @@ class wpdevart_countdown_admin_menu{
 			$this->plugin_url=trailingslashit(dirname(plugins_url('',__FILE__)));
 
 
-		// post page insert button
+		// Post/Page insert button
 		add_action('media_buttons_context', array($this,'wpdevart_countdown_button'));
 		add_action( 'wp_ajax_wpdevart_countdown_window_manager', array($this,'wpdevart_countdown_window_insert_content') );
 		
