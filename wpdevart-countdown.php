@@ -3,7 +3,7 @@
 Plugin Name: Countdown Wpdevart 
 Plugin URI: http://wpdevart.com/wordpress-countdown-plugin/
 Description: WordPress Countdown plugin is an nice tool to create and insert countdown timers into your posts/pages and widgets .
-Version: 1.2.1
+Version: 1.2.2
 Author: wpdevart
 Author URI: http://wpdevart.com 
 License: GPL3 http://www.gnu.org/licenses/gpl-3.0.html
@@ -58,7 +58,11 @@ class wpdevart_countdown_main{
 	public function registr_requeried_scripts(){
 		wp_register_script('countdown-front-end',$this->wpdevart_countdown_plugin_url.'includes/javascript/front_end_js.js');
 		wp_register_style('countdown_css',$this->wpdevart_countdown_plugin_url.'includes/style/style.css');
-		wp_register_style('animated',$this->wpdevart_countdown_plugin_url.'includes/style/effects.css');	
+		wp_register_style('animated',$this->wpdevart_countdown_plugin_url.'includes/style/effects.css');
+		
+		// datepicker
+		wp_register_script('foundation-datepicker',$this->wpdevart_countdown_plugin_url.'includes/javascript/foundation-datepicker.min.js');
+		wp_register_style('foundation-datepicker',$this->wpdevart_countdown_plugin_url.'includes/style/foundation-datepicker.min.css');	
 	}
 	
 	public function call_base_filters(){
@@ -68,6 +72,9 @@ class wpdevart_countdown_main{
   	public function include_requeried_scripts(){
 		wp_enqueue_script('wp-color-picker');
 		wp_enqueue_style( 'wp-color-picker' );
+		// datepicker
+		wp_enqueue_script('foundation-datepicker');
+		wp_enqueue_style('foundation-datepicker');
 	}
 
 }

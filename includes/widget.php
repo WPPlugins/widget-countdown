@@ -35,6 +35,8 @@ class wpdevart_countdown extends WP_Widget {
 		$instance['text_for_hour'] 			= $new_instance['text_for_hour'];
 		$instance['text_for_minut'] 		= $new_instance['text_for_minut'];
 		$instance['text_for_second'] 		= $new_instance['text_for_second'];
+		$instance['end_time_type'] 			= $new_instance['end_time_type'];
+		$instance['end_time_date'] 			= $new_instance['end_time_date'];
 		$instance['end_time'] 				= $new_instance['end_time'];
 		$instance['start_time'] 			= $new_instance['start_time'];
 		$instance['content'] 				= $new_instance['content'];		
@@ -56,7 +58,9 @@ class wpdevart_countdown extends WP_Widget {
 			'text_for_minut' 		=> 'Minuts',
 			'text_for_second' 		=> 'Seconds',
 			'start_time' 			=> mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y")),
+			'end_time_type' 		=> 'time',
 			'end_time' 				=> '0,1,5',
+			'end_time_date' 		=> date('d-m-Y 23:59'),
 			'action_end_time' 		=> 'hide',
 			'content' 		=> '',
 			'content_position' 		=> 'center',
@@ -97,7 +101,7 @@ class wpdevart_countdown extends WP_Widget {
           <input id="<?php echo $this->get_field_id('text_for_second'); ?>" name="<?php echo $this->get_field_name('text_for_second'); ?>" type="text" value="<?php echo $instance['text_for_second']; ?>" class="widefat">
         </p>
         
-        <p class="flb_field"> 
+       
         <?php $time_end=explode(',',$instance['end_time']);
 		
 		if(isset($time_end[0]) && isset($time_end[1]) && isset($time_end[2]) ){
@@ -126,6 +130,20 @@ class wpdevart_countdown extends WP_Widget {
 			  font-weight: bold;
 			  color: rgba(10, 154, 62, 1);
 			}</style>
+        <p class="experet_type">
+          <label for="<?php echo $this->get_field_id('end_time_type'); ?>">Countdown expire type :</label>
+          <br>
+          <select class="show_hide_experet_type" id="<?php echo $this->get_field_id('end_time_type'); ?>" name="<?php echo $this->get_field_name('end_time_type'); ?>">
+                <option <?php selected('time',$instance['end_time_type']) ?> value="time">Time</option>
+                <option <?php selected('date',$instance['end_time_type']) ?> value="date">Date</option>
+          </select>
+        </p>
+        <p class="experet_type_date">
+        <label>Countdown expiry date :</label>
+        <br>
+        <input type="text" id="<?php echo $this->get_field_id('end_time_date'); ?>" name="<?php echo $this->get_field_name('end_time_date'); ?>" value="<?php echo $instance['end_time_date'] ?>" class="wpdevart-date-time-picker" /><small>dd-mm-yyyy hh:ii</small>
+        </p>
+        <p class="flb_field experet_type_time"> 
         <label>Countdown expire time :</label>
           <br>     
             <span style="display:inline-block; margin-right:3px; width:55px;">
@@ -245,6 +263,41 @@ class wpdevart_countdown extends WP_Widget {
         </p>
         <br>
         <input type="hidden" id="flb-submit" name="flb-submit" value="1">
+        <script>
+        jQuery('.wpdevart-date-time-picker').ready(function(){
+				var nowTemp = new Date();
+				var now = new Date(nowTemp.getFullYear(), nowTemp.getMonth(), nowTemp.getDate(), 0, 0, 0, 0);
+				jQuery('.wpdevart-date-time-picker').fdatepicker({
+				  format: 'dd-mm-yyyy hh:ii',
+				  pickTime: true,
+				  onRender: function (date) {
+					return date.valueOf() < now.valueOf() ? 'disabled' : '';
+				}
+				});
+			});
+			jQuery('.show_hide_experet_type').ready(function(){
+				jQuery('.show_hide_experet_type').each(function(index, element) {
+					if(jQuery(this).val()=='time'){
+						jQuery(this).parent().parent().find(jQuery('.experet_type_date')).hide();
+						jQuery(this).parent().parent().find(jQuery('.experet_type_time')).show();
+					}
+					if(jQuery(this).val()=='date'){
+						jQuery(this).parent().parent().find(jQuery('.experet_type_date')).show();
+						jQuery(this).parent().parent().find(jQuery('.experet_type_time')).hide();
+					}
+				});
+				jQuery('.show_hide_experet_type').change(function(){
+					if(jQuery(this).val()=='time'){
+						jQuery(this).parent().parent().find(jQuery('.experet_type_date')).hide();
+						jQuery(this).parent().parent().find(jQuery('.experet_type_time')).show();
+					}
+					if(jQuery(this).val()=='date'){
+						jQuery(this).parent().parent().find(jQuery('.experet_type_date')).show();
+						jQuery(this).parent().parent().find(jQuery('.experet_type_time')).hide();
+					}
+				})				
+			})
+			</script>
         <a href="http://wpdevart.com/wordpress-countdown-plugin/" target="_blank" style="color: rgba(10, 154, 62, 1);; font-weight: bold; font-size: 18px; text-decoration: none;">Upgrade to Pro Version</a>
 		<?php 
 	}
@@ -253,9 +306,16 @@ class wpdevart_countdown extends WP_Widget {
 		self::$id_for_content++;
 		$output_html='';			
 			 
-		$time_experit=explode(',',$parametrs['end_time']);
-		$time_diferent=(int)$time_experit[0]*24*3600+(int)+$time_experit[1]*3600+(int)$time_experit[2]*60+$parametrs['start_time']-mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y"));
-		
+		if(isset($parametrs['end_time_type']) && $parametrs['end_time_type']=='date'){
+			$end_date=explode(' ',$parametrs['end_time_date']);
+			$end_date_only_date=explode('-',$end_date[0]);
+			$end_date_hour=explode(':',$end_date[1]);
+			$curent_time=mktime ($end_date_hour['0'], $end_date_hour[1],0,$end_date_only_date[1], $end_date_only_date[0],$end_date_only_date[2]);
+			$time_diferent=$curent_time-mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y"));
+		}else{
+			$time_experit=explode(',',$parametrs['end_time']);
+			$time_diferent=(int)$time_experit[0]*24*3600+(int)+$time_experit[1]*3600+(int)$time_experit[2]*60+$parametrs['start_time']-mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y"));
+		}		
 		$day_left=(int)($time_diferent/(3600*24));
 		$hourse_left=(int)(($time_diferent-$day_left*24*3600)/(3600));
 		$minuts_left=(int)(($time_diferent-$day_left*24*3600-$hourse_left*3600)/(60));

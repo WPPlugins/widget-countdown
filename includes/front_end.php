@@ -45,6 +45,8 @@ class wpdevart_countdown_front_end{
 			"text_for_minut"		=> "minutes",
 			"text_for_second"		=> "seconds",
 			"start_time"			=> mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y")),
+			"countdown_end_type"	=> "time",
+			"end_date"				=> date('d-m-Y 23:59'),
 			"end_time"				=> "0,1,0",
 			"action_end_time"		=> "hide",
 			"content_position"		=> "center",
@@ -55,9 +57,16 @@ class wpdevart_countdown_front_end{
 			
 			
 			 
-		$time_experit=explode(',',$curent_value['end_time']);
-		$time_diferent=(int)$time_experit[0]*24*3600+(int)+$time_experit[1]*3600+(int)$time_experit[2]*60+$curent_value['start_time']-mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y"));
-		
+		if(isset($curent_value['countdown_end_type']) && $curent_value['countdown_end_type']=='date'){
+			$end_date=explode(' ',$curent_value['end_date']);
+			$end_date_only_date=explode('-',$end_date[0]);
+			$end_date_hour=explode(':',$end_date[1]);
+			$curent_time=mktime ($end_date_hour['0'], $end_date_hour[1],0,$end_date_only_date[1], $end_date_only_date[0],$end_date_only_date[2]);
+			$time_diferent=$curent_time-mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y"));
+		}else{
+			$time_experit=explode(',',$curent_value['end_time']);
+			$time_diferent=(int)$time_experit[0]*24*3600+(int)+$time_experit[1]*3600+(int)$time_experit[2]*60+$curent_value['start_time']-mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y"));
+		}		
 		$day_left=(int)($time_diferent/(3600*24));
 		$hourse_left=(int)(($time_diferent-$day_left*24*3600)/(3600));
 		$minuts_left=(int)(($time_diferent-$day_left*24*3600-$hourse_left*3600)/(60));
@@ -87,8 +96,16 @@ class wpdevart_countdown_front_end{
 	public function wpdevart_countdown_javascript($parametrs_for_countedown){
 		$output_js='';
 		
-		$time_experit=explode(',',$parametrs_for_countedown['end_time']);
-		$time_diferent=(int)$time_experit[0]*24*3600+(int)+$time_experit[1]*3600+(int)$time_experit[2]*60+$parametrs_for_countedown['start_time']-mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y"));
+		if(isset($parametrs_for_countedown['countdown_end_type']) && $parametrs_for_countedown['countdown_end_type']=='date'){
+			$end_date=explode(' ',$parametrs_for_countedown['end_date']);
+			$end_date_only_date=explode('-',$end_date[0]);
+			$end_date_hour=explode(':',$end_date[1]);
+			$curent_time=mktime ($end_date_hour['0'], $end_date_hour[1],0,$end_date_only_date[1], $end_date_only_date[0],$end_date_only_date[2]);
+			$time_diferent=$curent_time-mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y"));
+		}else{
+			$time_experit=explode(',',$parametrs_for_countedown['end_time']);
+			$time_diferent=(int)$time_experit[0]*24*3600+(int)+$time_experit[1]*3600+(int)$time_experit[2]*60+$parametrs_for_countedown['start_time']-mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y"));
+		}	
 		$day_left=(int)($time_diferent/(3600*24));
 		$hourse_left=(int)(($time_diferent-$day_left*24*3600)/(3600));
 		$minuts_left=(int)(($time_diferent-$day_left*24*3600-$hourse_left*3600)/(60));

@@ -108,7 +108,27 @@ class wpdevart_countdown_admin_menu{
 							<input type="text" name="countdown_seconds_text"   id="countdown_seconds_text" value="Seconds">
 						</td>                
 					</tr>
-                	<tr>
+                    <tr>
+						<td>
+							expiry date type <span title="Type here Second field text." class="desription_class">?</span>
+                           
+						</td>
+						<td>
+							 <select class="show_hide_experet_type" id="countdown_experet_type">
+                                    <option selected="selected" value="time">Time</option>
+                                    <option value="date">Date</option>
+                             </select>
+						</td>                
+					</tr>
+                     <tr class="expert_type_date" style="display:none">
+						<td>
+							Countdown expiry date : <span title="Type here Second field text." class="desription_class">?</span>
+						</td>
+						<td>
+       						 <input type="text"  value="<?php echo  date('d-m-Y 23:59') ?>" id="countdown_experet_date" /><small>dd-mm-yyyy hh:ii</small>
+						</td>                
+					</tr>
+                	<tr  class="expert_type_time">
 						<td>
 							Countdown expire time <span title="Type the Countdown expire time." class="desription_class">?</span>
 						</td>
@@ -293,7 +313,25 @@ class wpdevart_countdown_admin_menu{
 		jQuery('.coming_set_hiddens').each(function(index, element) {
 			jQuery('.tr_'+jQuery(this).val()).show();
 		});
-		
+		// show hidden countdown end date type
+		jQuery('.show_hide_experet_type').change(function(){
+			if(jQuery(this).val()=='date'){
+				jQuery('.expert_type_date').show();
+				jQuery('.expert_type_time').hide();
+			}else{
+				jQuery('.expert_type_date').hide();
+				jQuery('.expert_type_time').show();
+			}
+		})	
+		var nowTemp = new Date();
+		var now = new Date(nowTemp.getFullYear(), nowTemp.getMonth(), nowTemp.getDate(), 0, 0, 0, 0);
+		jQuery('#countdown_experet_date').fdatepicker({
+		  format: 'dd-mm-yyyy hh:ii',
+		  pickTime: true,
+		  onRender: function (date) {
+			return date.valueOf() < now.valueOf() ? 'disabled' : '';
+		   }
+		});
 		
 		jQuery( '.slider_div' ).slider({
 			orientation: "horizontal",
@@ -321,6 +359,12 @@ class wpdevart_countdown_admin_menu{
 					
 				if(jQuery('#countdown_seconds_text').length)
 					variables=variables+'text_for_second="'+jQuery('#countdown_seconds_text').val()+'" ';
+				
+				if(jQuery('#countdown_experet_type').length)
+					variables=variables+'countdown_end_type="'+jQuery('#countdown_experet_type').val()+'" ';
+				
+				if(jQuery('#countdown_experet_date').length)
+					variables=variables+'end_date="'+jQuery('#countdown_experet_date').val()+'" ';
 				
 				if(jQuery('#countdown_start_date').length)
 					variables=variables+'start_time="'+jQuery('#countdown_start_date').val()+'" ';
