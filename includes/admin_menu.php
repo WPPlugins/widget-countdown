@@ -110,7 +110,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>
                     <tr>
 						<td>
-							expiry date type <span title="Type here Second field text." class="desription_class">?</span>
+							Countdown date picker type <span title="Choose the date picker type." class="desription_class">?</span>
                            
 						</td>
 						<td>

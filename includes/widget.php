@@ -131,7 +131,7 @@ class wpdevart_countdown extends WP_Widget {
 			  color: rgba(10, 154, 62, 1);
 			}</style>
         <p class="experet_type">
-          <label for="<?php echo $this->get_field_id('end_time_type'); ?>">Countdown expire type :</label>
+          <label for="<?php echo $this->get_field_id('end_time_type'); ?>">Countdown date picker type :</label>
           <br>
           <select class="show_hide_experet_type" id="<?php echo $this->get_field_id('end_time_type'); ?>" name="<?php echo $this->get_field_name('end_time_type'); ?>">
                 <option <?php selected('time',$instance['end_time_type']) ?> value="time">Time</option>
