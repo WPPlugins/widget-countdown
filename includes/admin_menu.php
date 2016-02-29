@@ -198,7 +198,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>
                     <tr>
 						<td>
-							Countdown timer Buttons type<span class="pro_feature"> (pro)</span> <span title="Select the Countdown buttons type." class="desription_class">?</span>
+							Countdown timer buttons type<span class="pro_feature"> (pro)</span> <span title="Select the Countdown buttons type." class="desription_class">?</span>
 						</td>
 						<td>
                            <select onChange="alert(countdown_pro_text)" id="countdown_type" class="coming_set_hiddens">
@@ -257,7 +257,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>
                      <tr  class="tr_button tr_vertical_slide">
 						<td>
-							Countdown timer font-size<span class="pro_feature"> (pro)</span> <span title="Type the Countdown font-size." class="desription_class">?</span>
+							Countdown timer font size<span class="pro_feature"> (pro)</span> <span title="Type the Countdown font-size." class="desription_class">?</span>
 						</td>
 						<td>
 							<input onClick="alert(countdown_pro_text)" type="text" name="countdown_font_size" id="countdown_font_size" value="30">(Px)
@@ -435,7 +435,7 @@ die;
 	}
    </style>
   	 <div class="image_width_description">
-     <span class="description">For adding countdown timer into your pages/posts go to your pages/posts and use Countdown shortcode. Click on shortcode and set Countdown timer options, then click on "Insert Countdown". Check the screenshot below</span>
+     <span class="description">For adding countdown timer into your pages/posts go to your pages/posts editor and use Countdown shortcode. Click on shortcode and set Countdown timer options, then click on "Insert Countdown" button. Check the screenshot below</span>
     	<img class="image" src="<?php echo $this->plugin_url.'images/post_example.jpg' ?>">
     </div>
      <div class="image_width_description">
