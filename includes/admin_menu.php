@@ -182,7 +182,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>
                     <tr>
 						<td>
-							Distance from top <span title="Type the Countdown distance from top." class="desription_class">?</span>
+							Countdown distance from top <span title="Type the Countdown distance from top." class="desription_class">?</span>
 						</td>
 						<td>
 							<input type="text" name="countdown_top_distance"  id="countdown_top_distance" value="10">(Px)
@@ -190,7 +190,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>
 					<tr>
 						<td>
-							Distance from bottom <span title="Type the Countdown distance from bottom." class="desription_class">?</span>
+							Countdown distance from bottom <span title="Type the Countdown distance from bottom." class="desription_class">?</span>
 						</td>
 						<td>
 							<input type="text" name="countdown_bottom_distance"  id="countdown_bottom_distance" value="10">(Px)

@@ -190,13 +190,13 @@ class wpdevart_countdown extends WP_Widget {
         </p>
         
          <p class="flb_field">
-            <label for="<?php echo $this->get_field_id('top_ditance'); ?>">Distance from top:</label>
+            <label for="<?php echo $this->get_field_id('top_ditance'); ?>">Countdown distance from top:</label>
             <br>
             <input id="<?php echo $this->get_field_id('top_ditance'); ?>" name="<?php echo $this->get_field_name('top_ditance'); ?>" type="text" value="<?php echo $instance['top_ditance']; ?>" class="widefat">
         </p>
         
         <p class="flb_field">
-            <label for="<?php echo $this->get_field_id('bottom_distance'); ?>">Distance from bottom:</label>
+            <label for="<?php echo $this->get_field_id('bottom_distance'); ?>">Countdown distance from bottom:</label>
             <br>
             <input id="<?php echo $this->get_field_id('bottom_distance'); ?>" name="<?php echo $this->get_field_name('bottom_distance'); ?>" type="text" value="<?php echo $instance['bottom_distance']; ?>" class="widefat">
         </p>
