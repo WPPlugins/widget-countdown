@@ -55,7 +55,7 @@ class wpdevart_countdown extends WP_Widget {
 			'title' 				=> '',
 			'text_for_day' 			=> 'Days',
 			'text_for_hour' 		=> 'Hours',
-			'text_for_minut' 		=> 'Minuts',
+			'text_for_minut' 		=> 'Minutes',
 			'text_for_second' 		=> 'Seconds',
 			'start_time' 			=> mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y")),
 			'end_time_type' 		=> 'time',
