@@ -108,7 +108,7 @@
   animation-name: flash;
 }
 
-/* Notice: originally authored by Nick Pettit - https://github.com/nickpettit/glide, thanks to Nick Pettit */
+/* Originally authored by Nick Pettit - https://github.com/nickpettit/glide, thanks to Nick Pettit */
 
 @-webkit-keyframes pulse {
   0% {
