@@ -16,14 +16,14 @@ class wpdevart_countdown_admin_menu{
 			$this->plugin_url=trailingslashit(dirname(plugins_url('',__FILE__)));
 
 
-		// Post/Page insert button
+		// Posts/Pages insert button
 		add_action('media_buttons_context', array($this,'wpdevart_countdown_button'));
 		add_action( 'wp_ajax_wpdevart_countdown_window_manager', array($this,'wpdevart_countdown_window_insert_content') );
 		
 		add_action( 'wp_ajax_wpdevart_countdown_page_save', array($this,'save_in_databese') );
 		add_action( 'wp_ajax_wpdevart_countdown_send_mail', array($this,'sending_mail') );
 	}
-	/*############################### Post/Page insert button  ########################################*/
+	/*############################### Posts/Pages insert button  ########################################*/
 	public function wpdevart_countdown_button($context) {
 	  
 	  $img = $this->plugin_url. 'images/post_button.jpg';

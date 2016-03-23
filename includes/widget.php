@@ -1,5 +1,5 @@
 <?php 
-/*############################### COUNTDOWN WIDGET PLUGIN CODE ###############################################*/
+/*############################### WIDGET CODE ###############################################*/
 class wpdevart_countdown extends WP_Widget {
 	private static $id_for_content=0;
 	// Constructor //	
@@ -10,7 +10,7 @@ class wpdevart_countdown extends WP_Widget {
 
 	}
 
-	/*WordPress countdown display in front*/
+	/*WordPress countdown display in front-end*/
 	function widget($args, $instance) {
 		self::$id_for_content++;
 		extract( $args );
@@ -27,7 +27,7 @@ class wpdevart_countdown extends WP_Widget {
 		echo $after_widget;
 	}
 
-	// Update Settings //
+	// Settings Update //
 		function update($new_instance, $old_instance) {	
 		extract( $args );
 		$instance['title'] = strip_tags($new_instance['title']);    
@@ -44,7 +44,7 @@ class wpdevart_countdown extends WP_Widget {
 		$instance['content_position'] 		= $new_instance['content_position'];
 		$instance['top_ditance'] 			= $new_instance['top_ditance'];
 		$instance['bottom_distance'] 		= $new_instance['bottom_distance'];
-		return $instance;  /// Function that return new value of parametrs
+		return $instance;  /// Function that return new value of parameters
 		
 	}
 
