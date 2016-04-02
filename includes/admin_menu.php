@@ -313,7 +313,7 @@ class wpdevart_countdown_admin_menu{
 		jQuery('.coming_set_hiddens').each(function(index, element) {
 			jQuery('.tr_'+jQuery(this).val()).show();
 		});
-		// show hidden countdown end date type
+		//Sshow hidden countdown end date type
 		jQuery('.show_hide_experet_type').change(function(){
 			if(jQuery(this).val()=='date'){
 				jQuery('.expert_type_date').show();
