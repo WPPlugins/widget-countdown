@@ -169,7 +169,7 @@ class wpdevart_countdown extends WP_Widget {
             <br>
             <select id="<?php echo $this->get_field_id('action_end_time'); ?>" name="<?php echo $this->get_field_name('action_end_time'); ?>">
                 <option <?php selected('show_text',$instance['action_end_time']) ?> value="show_text">Show text</option>
-                <option <?php selected('hide',$instance['action_end_time']) ?> value="hide">Hide</option>
+                <option <?php selected('hide',$instance['action_end_time']) ?> value="hide">Hide Timer</option>
             </select>
         </p>
         

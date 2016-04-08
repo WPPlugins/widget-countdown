@@ -22,7 +22,7 @@ class wpdevart_countdown_front_end{
 
 		//Hooks for popup iframe
 		add_action('wp_head',array($this,'generete_front_javascript'));
-		// Add shortcode
+		//Add shortcode part
 		add_shortcode( 'wpdevart_countdown', array($this,'wpdevart_wpdevart_countdown_shortcode') );
 		//For updated parameters
 		
