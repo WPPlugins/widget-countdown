@@ -16,14 +16,14 @@ class wpdevart_countdown_admin_menu{
 			$this->plugin_url=trailingslashit(dirname(plugins_url('',__FILE__)));
 
 
-		// Posts/Pages insert button
+		// Insert button
 		add_action('media_buttons_context', array($this,'wpdevart_countdown_button'));
 		add_action( 'wp_ajax_wpdevart_countdown_window_manager', array($this,'wpdevart_countdown_window_insert_content') );
 		
 		add_action( 'wp_ajax_wpdevart_countdown_page_save', array($this,'save_in_databese') );
 		add_action( 'wp_ajax_wpdevart_countdown_send_mail', array($this,'sending_mail') );
 	}
-	/*############################### Posts/Pages insert button  ########################################*/
+	/*############################### Insert button  ########################################*/
 	public function wpdevart_countdown_button($context) {
 	  
 	  $img = $this->plugin_url. 'images/post_button.jpg';
@@ -143,7 +143,7 @@ class wpdevart_countdown_admin_menu{
                             </span>
                           	<span style="display:inline-block; width:55px;"> 
                             	<input type="text"  placeholder="Minut"  id="countdownminute" size="3" value="1"/>
-                            	<small>minute</small>
+                            	<small>Minute</small>
                             </span>
                             <input type="hidden" value='<?php echo mktime (date("H"), date("i"), date("s"),date("n"), date("j"),date("Y")); ?>' id="countdown_start_date" name="countdown_start_date" />
                          </td>                
