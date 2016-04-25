@@ -495,13 +495,7 @@ die;
 						'site_url'		=>	'http://wpdevart.com/wordpress-polls-plugin',
 						'title'			=>	'WordPress Poll',
 						'description'	=>	'WordPress Polls plugin is an wonderful tool for creating polls and survey forms for your visitors. You can use our polls on widgets, posts and pages.'
-						),
-			'twitter'=>array(
-						'image_url'		=>	$this->plugin_url.'images/featured_plugins/twitter.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-twitter-plugin',
-						'title'			=>	'Twitter button plus',
-						'description'	=>	'Twitter button plus is nice and useful tool to show Twitter tweet button on your posts and pages.'
-						),															
+						),														
 			
 		);
 		?>
