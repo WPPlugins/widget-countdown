@@ -18,7 +18,7 @@ class wpdevart_countdown extends WP_Widget {
 		// Before widget code //
 		echo $before_widget;
 		
-		// Title of widget //
+		// Widget title//
 		if ( $title ) { echo $before_title . $title . $after_title; }
 		// Widget output //
 		echo $this->wpdevart_generete_front_end($instance);

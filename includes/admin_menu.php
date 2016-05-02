@@ -476,7 +476,7 @@ die;
 						'image_url'		=>	$this->plugin_url.'images/featured_plugins/countdown.jpg',
 						'site_url'		=>	'http://wpdevart.com/wordpress-countdown-plugin/',
 						'title'			=>	'WordPress Countdown plugin',
-						'description'	=>	'WordPress Countdown plugin is an nice tool to create and insert countdown timers into your posts/pages and widgets.'
+						'description'	=>	'WordPress Countdown plugin is an nice tool for creating countdown timers for your posts/pages and widgets.'
 						),
 			'lightbox'=>array(
 						'image_url'		=>	$this->plugin_url.'images/featured_plugins/lightbox.png',
