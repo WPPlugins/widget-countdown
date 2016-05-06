@@ -27,7 +27,7 @@ class wpdevart_countdown_front_end{
 		//For updated parameters
 		
 	}
-	/*###################### Scripts and Styles of Countdown ##################*/
+	/*###################### Scripts and Styles ##################*/
 	public function generete_front_javascript(){
 		
 		wp_enqueue_script('countdown-front-end');
