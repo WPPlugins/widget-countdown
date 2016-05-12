@@ -10,7 +10,7 @@ class wpdevart_countdown extends WP_Widget {
 
 	}
 
-	/*WordPress countdown display in front-end*/
+	/* Displaying countdown in front-end*/
 	function widget($args, $instance) {
 		self::$id_for_content++;
 		extract( $args );
@@ -27,7 +27,7 @@ class wpdevart_countdown extends WP_Widget {
 		echo $after_widget;
 	}
 
-	// Settings Update //
+	//  Update Settings //
 		function update($new_instance, $old_instance) {	
 		extract( $args );
 		$instance['title'] = strip_tags($new_instance['title']);    
