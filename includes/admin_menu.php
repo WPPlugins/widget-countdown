@@ -482,7 +482,7 @@ die;
 						'image_url'		=>	$this->plugin_url.'images/featured_plugins/lightbox.png',
 						'site_url'		=>	'http://wpdevart.com/wordpress-lightbox-plugin',
 						'title'			=>	'WordPress Lightbox plugin',
-						'description'	=>	'WordPress lightbox plugin is an high customizable and responsive product for displaying images and videos in popup.'
+						'description'	=>	'WordPress lightbox is an high customizable and responsive plugin for displaying images and videos in popup.'
 						),
 			'facebook'=>array(
 						'image_url'		=>	$this->plugin_url.'images/featured_plugins/facebook.jpg',
