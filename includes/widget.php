@@ -174,13 +174,13 @@ class wpdevart_countdown extends WP_Widget {
         </p>
         
         <p class="flb_field">
-          <label for="<?php echo $this->get_field_id('content'); ?>">Message after countdown expired:</label>
+          <label for="<?php echo $this->get_field_id('content'); ?>">Message after countdown expire:</label>
           <br>
           <textarea type="text" id="<?php echo $this->get_field_id('content'); ?>" name="<?php echo $this->get_field_name('content'); ?>"><?php echo $instance['content']; ?></textarea>   
         </p>
         
          <p class="flb_field">
-            <label>Countdown timer position: </label>
+            <label>Countdown position: </label>
             <br>
             <select id="<?php echo $this->get_field_id('content_position'); ?>" name="<?php echo $this->get_field_name('content_position'); ?>">
                 <option <?php selected('left',$instance['content_position']) ?> value="left">Left</option>
@@ -202,7 +202,7 @@ class wpdevart_countdown extends WP_Widget {
         </p>
         
         <p class="flb_field">
-            <label>Countdown timer Buttons type:<span class="pro_feature"> (pro)</span> </label>
+            <label>Countdown Buttons type:<span class="pro_feature"> (pro)</span> </label>
             <br>
             <select onChange="alert(countdown_pro_text)">
                 <option selected="selected" value="button">Button</option>
@@ -212,7 +212,7 @@ class wpdevart_countdown extends WP_Widget {
         </p>
         
         <p class="flb_field tr_button tr_circle tr_vertical_slide">
-            <label>Countdown timer text color:<span class="pro_feature"> (pro)</span></label>
+            <label>Countdown text color:<span class="pro_feature"> (pro)</span></label>
             <br>
             <div onClick="alert(countdown_pro_text)">
                 <div class="wp-picker-container"><a tabindex="0" class="wp-color-result" title="Select Color" data-current="Current Color" style="background-color: rgb(0, 0, 0);"></a></div>
@@ -220,7 +220,7 @@ class wpdevart_countdown extends WP_Widget {
         </p>
         
         <p class="flb_field tr_button tr_circle tr_vertical_slide">
-            <label> Countdown timer background color:<span class="pro_feature"> (pro)</span></label>
+            <label> Countdown background color:<span class="pro_feature"> (pro)</span></label>
             <br>
             <div onClick="alert(countdown_pro_text)">
                 <div class="wp-picker-container"><a tabindex="0" class="wp-color-result" title="Select Color" data-current="Current Color" style="background-color: rgb(62, 89, 165);"></a></div>
@@ -234,25 +234,25 @@ class wpdevart_countdown extends WP_Widget {
         </p>
         
          <p class="flb_field tr_circle">
-          <label>Countdown timer border width:<span class="pro_feature"> (pro)</span></label>
+          <label>Countdown border width:<span class="pro_feature"> (pro)</span></label>
           <br>
           <input onClick="alert(countdown_pro_text)"  type="text" value="5" class="widefat">%(0-100)
         </p>
         
          <p class="flb_field tr_button">
-          <label>Countdown timer border radius:<span class="pro_feature"> (pro)</span></label>
+          <label>Countdown border radius:<span class="pro_feature"> (pro)</span></label>
           <br>
           <input onClick="alert(countdown_pro_text)"  type="text" value="8" class="widefat">
         </p>
         
          <p class="flb_field tr_button tr_vertical_slide">
-          <label>Countdown timer font-size:<span class="pro_feature"> (pro)</span></label>
+          <label>Countdown font-size:<span class="pro_feature"> (pro)</span></label>
           <br>
           <input onClick="alert(countdown_pro_text)"  type="text" value="20" class="widefat">(Px)
         </p>
        
         <p class="flb_field tr_button tr_circle tr_vertical_slide">
-          <label>Countdown timer Font family:<span class="pro_feature"> (pro)</span></label>
+          <label>Countdown Font family:<span class="pro_feature"> (pro)</span></label>
           <br>
           <?php wpdevart_countdown_setting::generete_fonts('font_famely','monospace') ?>
         </p>
