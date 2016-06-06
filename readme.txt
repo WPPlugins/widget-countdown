@@ -4,7 +4,7 @@ Donate link: http://wpdevart.com/wordpress-countdown-plugin
 Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown, time counter
 Requires at least: 3.3.0
 Tested up to: 4.2.3
-Stable tag: 1.3.8
+Stable tag: 1.3.9
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -149,35 +149,35 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 = 1.0.8 =
 
-*  edit comments for developers.
+*  Edit comments for developers.
 
 = 1.0.9 =
 
-*  edit some comments in code.
+*  Edit some comments in code.
 
 = 1.1.0 =
 
-*  made some corrections.
+*  Made some corrections.
 
 = 1.1.1 =
 
-*  edited some text.
+*  Edited some text.
 
 = 1.1.2 =
 
-*  made some corrections.
+*  Made some corrections.
 
 = 1.1.3 =
 
-*  edit some scripts.
+*  Edit some scripts.
 
 = 1.1.4 =
 
-*  made changes.
+*  Made changes.
 
 = 1.1.5 =
 
-*  fixed notices.
+*  Fixed notices.
 
 = 1.1.6 =
 
@@ -193,7 +193,7 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 = 1.1.9 =
 
-*  fixed notices.
+*  Fixed notices.
 
 = 1.2.0 =
 
@@ -233,19 +233,19 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 = 1.2.9 =
 
-*  change some texts in code.
+*  Change some texts in code.
 
 = 1.3.0 =
 
-*  change some admin options.
+*  Change some admin options.
 
 = 1.3.1 =
 
-*  edit admin options.
+*  Edit admin options.
 
 = 1.3.2 =
 
-*  fixed notices.
+*  Fixed notices.
 
 = 1.3.3 =
 
@@ -261,15 +261,19 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 = 1.3.6 =
 
-*  change some texts.
+*  Change some texts.
 
 = 1.3.7 =
 
-*  made some changes.
+*  Made some changes.
 
 = 1.3.8 =
 
-*  fixed notices.
+*  Fixed notices.
+
+= 1.3.9 =
+
+*  Edit featured plugins texts.
 
 == Wordpress Countdown step by step guide ==
 

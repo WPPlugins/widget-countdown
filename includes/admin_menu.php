@@ -313,7 +313,7 @@ class wpdevart_countdown_admin_menu{
 		jQuery('.coming_set_hiddens').each(function(index, element) {
 			jQuery('.tr_'+jQuery(this).val()).show();
 		});
-		//Sshow hidden countdown end date type
+		//Show hidden countdown end date type
 		jQuery('.show_hide_experet_type').change(function(){
 			if(jQuery(this).val()=='date'){
 				jQuery('.expert_type_date').show();
@@ -493,7 +493,7 @@ die;
 			'poll'=>array(
 						'image_url'		=>	$this->plugin_url.'images/featured_plugins/poll.png',
 						'site_url'		=>	'http://wpdevart.com/wordpress-polls-plugin',
-						'title'			=>	'WordPress Poll',
+						'title'			=>	'WordPress Polls plugin',
 						'description'	=>	'WordPress Polls plugin is an wonderful tool for creating polls and survey forms for your visitors. You can use our polls on widgets, posts and pages.'
 						),														
 			

@@ -338,7 +338,7 @@ class wpdevart_countdown extends WP_Widget {
 		</div>';
 		$output_html.='</div>';
 		
-		/************************** Output JS ************************************/
+		/************************** JS Output ************************************/
 		$output_js='';
 
 		if($parametrs['action_end_time']=='hide'){
