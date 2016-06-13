@@ -5,7 +5,7 @@ class wpdevart_countdown extends WP_Widget {
 	// Constructor //	
 	function __construct() {		
 		$widget_ops = array( 'classname' => 'wpdevart_countdown', 'description' => 'Countdown timer for widget ' ); // Widget Settings
-		$control_ops = array( 'id_base' => 'wpdevart_countdown' ); // Widget Control Settings
+		$control_ops = array( 'id_base' => 'wpdevart_countdown' ); // Widget Controls
 		parent::__construct( 'wpdevart_countdown', 'Countdown', $widget_ops, $control_ops ); // Create the widget
 
 	}
@@ -48,7 +48,7 @@ class wpdevart_countdown extends WP_Widget {
 		
 	}
 
-	/* Admin page opions */
+	/* Admin page options */
 	function form($instance) {
 		
 		$defaults = array( 
