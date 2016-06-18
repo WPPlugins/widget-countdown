@@ -155,7 +155,7 @@ class wpdevart_countdown extends WP_Widget {
             </span>
             
             <span style="display:inline-block; width:55px;"> 
-                <input onChange="insert_in_input();" type="text"  placeholder="Minut"  class="countdownminute" size="3" value="<?php echo $minute_of_end ?>"/><small>minute</small>                
+                <input onChange="insert_in_input();" type="text"  placeholder="Minut"  class="countdownminute" size="3" value="<?php echo $minute_of_end ?>"/><small>Minute</small>                
             </span>
             <script>function insert_in_input(){
 				document.getElementById('<?php echo $this->get_field_id('end_time'); ?>').value=document.getElementById('<?php echo $this->get_field_id('end_time'); ?>').parentNode.getElementsByClassName('countdownday')[0].value+','+document.getElementById('<?php echo $this->get_field_id('end_time'); ?>').parentNode.getElementsByClassName('countdownhour')[0].value+','+document.getElementById('<?php echo $this->get_field_id('end_time'); ?>').parentNode.getElementsByClassName('countdownminute')[0].value
