@@ -150,12 +150,12 @@ class wpdevart_countdown_admin_menu{
 					</tr>                            
 					<tr>
 						<td>
-							<span style="color:red">After Countdown expired</span> <span title="Select the action after Countdown time expired." class="desription_class">?</span>
+							<span style="color:red">After Countdown expire</span> <span title="Select the action after Countdown time expired." class="desription_class">?</span>
 						</td>
 						<td>
                            <select id="countdownstart_on" >
                                 <option selected="selected" value="hide">Hide countdown</option>
-                                <option value="show_text">Show text</option>
+                                <option value="show_text">Show message</option>
                         	</select>
                          </td>                
 					</tr>
