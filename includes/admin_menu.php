@@ -313,7 +313,7 @@ class wpdevart_countdown_admin_menu{
 		jQuery('.coming_set_hiddens').each(function(index, element) {
 			jQuery('.tr_'+jQuery(this).val()).show();
 		});
-		//Show hidden countdown end date type
+		//Show hidden countdown end of date type
 		jQuery('.show_hide_experet_type').change(function(){
 			if(jQuery(this).val()=='date'){
 				jQuery('.expert_type_date').show();
@@ -435,11 +435,11 @@ die;
 	}
    </style>
   	 <div class="image_width_description">
-     <span class="description">For adding countdown timer into your pages/posts go to your pages/posts editor and use Countdown shortcode. Click on shortcode and set Countdown timer options, then click on "Insert Countdown" button. Check the screenshot below</span>
+     <span class="description">For adding countdown timer into your website pages/posts go to your pages/posts editor and use Countdown shortcode. Click on shortcode and set Countdown timer options, then click on "Insert Countdown" button. Check the screenshot below</span>
     	<img class="image" src="<?php echo $this->plugin_url.'images/post_example.jpg' ?>">
     </div>
      <div class="image_width_description">
-     <span class="description">For adding countdown timer to your Sidebar go to your Widgets page, drop and down Countdown widget into your sidebar. Then set the Countdown timer options, then save changes. Look the screenshot below</span>
+     <span class="description">For adding countdown timer into your website Sidebars go to your Widgets page, drop and down Countdown widget into your sidebar. Then set the Countdown timer options, then save changes. Look the screenshot below</span>
     	<img class="image" src="<?php echo $this->plugin_url.'images/widget_example.jpg' ?>">
     </div>
 

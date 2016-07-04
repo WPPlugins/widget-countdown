@@ -44,7 +44,7 @@ class wpdevart_countdown extends WP_Widget {
 		$instance['content_position'] 		= $new_instance['content_position'];
 		$instance['top_ditance'] 			= $new_instance['top_ditance'];
 		$instance['bottom_distance'] 		= $new_instance['bottom_distance'];
-		return $instance;  /// Function that return new value of parameters
+		return $instance;  /// Function that return parameters new value
 		
 	}
 
