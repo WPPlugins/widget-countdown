@@ -439,7 +439,7 @@ die;
     	<img class="image" src="<?php echo $this->plugin_url.'images/post_example.jpg' ?>">
     </div>
      <div class="image_width_description">
-     <span class="description">For adding countdown timer into your website Sidebars go to your Widgets page, drop and down Countdown widget into your sidebar. Then set the Countdown timer options, then save changes. Look the screenshot below</span>
+     <span class="description">For adding countdown timer into your website Sidebars go to your website Widgets page, pick and drop Countdown widget into your sidebar. Then set the Countdown timer options, then save changes. Look the screenshot below</span>
     	<img class="image" src="<?php echo $this->plugin_url.'images/widget_example.jpg' ?>">
     </div>
 

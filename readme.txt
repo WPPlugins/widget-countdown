@@ -4,7 +4,7 @@ Donate link: http://wpdevart.com/wordpress-countdown-plugin
 Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown, time counter
 Requires at least: 3.3.0
 Tested up to: 4.2.3
-Stable tag: 1.4.3
+Stable tag: 1.4.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -106,6 +106,10 @@ Yes dear user, you can use our date picker from calendar.
 = I purchased the pro version, but didn't download the pro file =
 
 Contact us at support@wpdevart.com and we will send you the pro version.
+
+= The pro version is one time pay or not =
+
+Yes dear users, you need to pay only one time for our pro version.
 
 Dear users, we also recommend you to take a look for this useful plugins - [WordPress booking calendar](https://wordpress.org/plugins/booking-calendar), [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](https://wordpress.org/plugins/like-box), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page), [Facebook comments WordPress](https://wordpress.org/plugins/comments-from-facebook), [WordPress lightbox plugin](https://wordpress.org/plugins/lightbox-popup) .
 
@@ -290,6 +294,10 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 = 1.4.3 =
 
 *  Fixed notices.
+
+= 1.4.4 =
+
+*  Edit admin options.
 
 == Wordpress Countdown step by step guide ==
 
