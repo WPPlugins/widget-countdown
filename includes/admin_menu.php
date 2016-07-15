@@ -78,7 +78,7 @@ class wpdevart_countdown_admin_menu{
                 <tbody> 
                     <tr>
 						<td>
-							Day field text <span title="Type here Day field text." class="desription_class">?</span>
+							Day field text <span title="Type here text for Day field." class="desription_class">?</span>
 						</td>
 						<td>
 							<input type="text" name="countdown_days_text"  id="countdown_days_text" value="Days">
@@ -86,7 +86,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>
                      <tr>
 						<td>
-							Hour field text  <span title="Type here Hour field text." class="desription_class">?</span>
+							Hour field text  <span title="Type here text for Hour field." class="desription_class">?</span>
 						</td>
 						<td>
 							<input type="text" name="countdown_hourse_text"   id="countdown_hourse_text" value="Hours">
@@ -94,7 +94,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>
                      <tr>
 						<td>
-							Minute field text <span title="Type here Minute field text." class="desription_class">?</span>
+							Minute field text <span title="Type here text for Minute field." class="desription_class">?</span>
 						</td>
 						<td>
 							<input type="text" name="countdown_minuts_text"  id="countdown_minuts_text" value="Minutes">
@@ -102,7 +102,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>
                      <tr>
 						<td>
-							Second field text <span title="Type here Second field text." class="desription_class">?</span>
+							Second field text <span title="Type here text for Second field." class="desription_class">?</span>
 						</td>
 						<td>
 							<input type="text" name="countdown_seconds_text"   id="countdown_seconds_text" value="Seconds">
@@ -122,7 +122,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>
                      <tr class="expert_type_date" style="display:none">
 						<td>
-							Countdown expiry date : <span title="Type here Second field text." class="desription_class">?</span>
+							Countdown expire date : <span title="Select Countdown expire date." class="desription_class">?</span>
 						</td>
 						<td>
        						 <input type="text"  value="<?php echo  date('d-m-Y 23:59') ?>" id="countdown_experet_date" /><small>dd-mm-yyyy hh:ii</small>
