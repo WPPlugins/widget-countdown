@@ -150,7 +150,7 @@ class wpdevart_countdown_admin_menu{
 					</tr>                            
 					<tr>
 						<td>
-							<span style="color:red">After Countdown expire</span> <span title="Select the action after Countdown time expired." class="desription_class">?</span>
+							<span style="color:red">After Countdown expire</span> <span title="Select the action you need after Countdown time expired." class="desription_class">?</span>
 						</td>
 						<td>
                            <select id="countdownstart_on" >
@@ -162,7 +162,7 @@ class wpdevart_countdown_admin_menu{
                     </tr>
                      <tr>
 						<td>
-							Message after countdown expired<span title="Type the message after countdown expired. " class="desription_class">?</span>
+							Message after countdown expired<span title="Type the message that will appear after countdown expired. " class="desription_class">?</span>
 						</td>
 						<td>
 							<textarea type="text" name="expeiret_text"   id="expeiret_text"></textarea>   

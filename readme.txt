@@ -4,7 +4,7 @@ Donate link: http://wpdevart.com/wordpress-countdown-plugin
 Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown, time counter
 Requires at least: 3.3.0
 Tested up to: 4.2.3
-Stable tag: 1.4.5
+Stable tag: 1.4.6
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -102,6 +102,10 @@ After that set the Countdown timer options. Now your Countdown widget is ready.
 = Can I select the expire date of Countdown timer from calendar =
 
 Yes dear user, you can use our date picker from calendar.
+
+= What files I need to upload for installing the plugin =
+
+You need to select the .zip file only, there is no need to extract the zip file, just upload it
 
 = I purchased the pro version, but didn't download the pro file =
 
@@ -261,7 +265,7 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 = 1.3.5 =
 
-*  fixed notices.
+*  Fixed notices.
 
 = 1.3.6 =
 
@@ -302,6 +306,10 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 = 1.4.5 =
 
 *  Fixed notices.
+
+= 1.4.6 =
+
+*  Edit admin menu descriptions.
 
 == Wordpress Countdown step by step guide ==
 
