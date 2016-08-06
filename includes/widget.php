@@ -350,7 +350,7 @@ class wpdevart_countdown extends WP_Widget {
 		});
 		";
 	
-		/************************** Output CSS ***********************************/
+		/************************** CSS Output ***********************************/
 		
 		$output_css='';
 		$output_css.='#main_countedown_widget_'.self::$id_for_content.' .countdown{text-align:'.$parametrs['content_position'].';}';

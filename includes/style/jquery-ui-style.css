@@ -173,7 +173,7 @@ input.ui-button {
 	padding: .4em 1em;
 }
 
-/* button icon element(s) */
+/* button icon elements */
 .ui-button-icon-only .ui-icon,
 .ui-button-text-icon-primary .ui-icon,
 .ui-button-text-icon-secondary .ui-icon,
@@ -208,7 +208,7 @@ input.ui-button {
 }
 
 /* workarounds */
-/* reset extra padding in Firefox, see h5bp.com/l */
+/* reset extra padding in Firefox browser, see h5bp.com/l */
 input.ui-button::-moz-focus-inner,
 button.ui-button::-moz-focus-inner {
 	border: 0;
