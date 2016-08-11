@@ -338,7 +338,7 @@ class wpdevart_countdown extends WP_Widget {
 		</div>';
 		$output_html.='</div>';
 		
-		/************************** JS Output ************************************/
+		/************************** JS Output Code ************************************/
 		$output_js='';
 
 		if($parametrs['action_end_time']=='hide'){
@@ -350,7 +350,7 @@ class wpdevart_countdown extends WP_Widget {
 		});
 		";
 	
-		/************************** CSS Output ***********************************/
+		/************************** CSS Output Code ***********************************/
 		
 		$output_css='';
 		$output_css.='#main_countedown_widget_'.self::$id_for_content.' .countdown{text-align:'.$parametrs['content_position'].';}';

@@ -31,7 +31,7 @@
 	clear: both;
 }
 .ui-helper-clearfix {
-	min-height: 0; /* support: IE7 */
+	min-height: 0; /* supports: IE7 */
 }
 .ui-helper-zfix {
 	width: 100%;
@@ -40,7 +40,7 @@
 	left: 0;
 	position: absolute;
 	opacity: 0;
-	filter:Alpha(Opacity=0); /* support: IE8 */
+	filter:Alpha(Opacity=0); /* supports: IE8 */
 }
 
 .ui-front {
@@ -84,7 +84,7 @@
 	position: relative;
 	margin: 2px 0 0 0;
 	padding: .5em .5em .5em .7em;
-	min-height: 0; /* support: IE7 */
+	min-height: 0; /* supports: IE7 */
 	font-size: 100%;
 }
 .ui-accordion .ui-accordion-icons {
@@ -143,7 +143,7 @@ button.ui-button-icons-only {
 	width: 3.7em;
 }
 
-/* button text element */
+/*  button text elements */
 .ui-button .ui-button-text {
 	display: block;
 	line-height: normal;
