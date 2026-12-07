@@ -1,301 +1,659 @@
-=== Countdown WordPress plugin ===
+=== Countdown Timer & CountUp, Sales Countdown for WooCommerce ===
 Contributors: wpdevart
 Donate link: http://wpdevart.com/wordpress-countdown-plugin
-Tags: countdown, count down, countdown timer, jQuery countdown, countdown generator, animated countdown, countdown widget, timer, countdown clock, wp countdown timer, event countdown, widget countdown, clock, countdown to time, countdown timer plugin, wordpress countdown, birthday countdown, html5 countdown, wp countdown, countdown timer widget, website countdown, date countdown, flash countdown, time counter, countdown system, yahoo 
+Tags: countdown, countdown widget, countdown timer,  countdown system, countdown generator
 Requires at least: 3.3.0
-Tested up to: 4.2.3
-Stable tag: 1.4.9
+Tested up to: 7.1
+Stable tag: 3.1.1
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Countdown WordPress plugin is an nice tool to create and insert countdown timers into your posts/pages and widgets. 
+Countdown and CountUp timers for posts, pages, widgets and WooCommerce sales, with Gutenberg block, Elementor widget and shortcode.
 
 == Description ==
 
-Our WordPress Countdown plugin allow website owners to create nice and functional Countdown timer just in a few minutes. This is the best way to create beautiful Countdown for your users.
-You can use our Countdown timer in your posts/pages and widgets. It's very easy to use and there isn't any need of coding knowledge for creating Countdowns.
+Countdown Timer & CountUp, WooCommerce Sales Countdown - Create and embed countdown timers in your posts, pages, and widgets (integrated with WooCommerce and Elementor). Our WordPress countdown plugin allows users to create beautiful and functional timers in just a few minutes.
 
-### View our WordPress Countdown plugin Demo page: 
+Designed to boost engagement and create urgency, the plugin allows you to easily display beautiful, animated timers for events, product launches, promotions, or special offers—without requiring any coding skills.
 
-[Countdown Demo](http://demo.wpdevart.com/wordpress-countdown-demo)
+With its intuitive interface, users can create and insert unlimited countdown timers into posts, pages, and widgets in just a few clicks. The plugin offers multiple timer types, including standard, circular, and vertical slider designs, giving you flexibility to match your site’s style. It also includes dozens of animation effects, allowing you to enhance visual appeal and capture visitors’ attention.
 
-Our WordPress Countdown plugin have a lot of useful features that you will like. 
+https://www.youtube.com/watch?v=JJ2vsr5n-ao
 
-### Features of WordPress Countdown plugin
+Fully responsive and optimized for all devices, the countdown timers look great on desktops, tablets, and mobile screens. You can customize various elements such as colors, fonts, sizes, and positioning, ensuring seamless integration with your website design. Additionally, the plugin lets you define actions after the timer expires—such as hiding the countdown or displaying a custom message—making it ideal for time-sensitive campaigns.
 
-*   **Easy install and use**
-*   **Works perfectly with all versions of WordPress**
-*   **Fully Responsive WordPress Countdown timer**
-*   **Ability to create unlimited Countdowns**
-*   **Ability to create Countdown in pages/posts**
-*   **Ability to create Countdown in widgets**
-*   **Ability to type your own text in Countdown day field**
-*   **Ability to type your own text in Countdown hour field**
-*   **Ability to type your own text in Countdown minute field**
-*   **Ability to type your own text in Countdown second field**
-*   **Ability to select the action after Countdown time expired**
-*   **Ability to type message after countdown timer expired**
-*   **Ability to choose the Countdown timer position**
-*   **Ability to type the Countdown timer distance from top**
-*   **Ability to type the Countdown timer distance from bottom**
-*   **Uses CSS3**
-*   **User friendly back-end for WordPress Countdown plugin**
-*   **Tested on popular WordPress themes**
+### Our plugin Demo page: 
 
-You can upgrade WordPress Countdown plugin to [WordPress Countdown Pro](http://wpdevart.com/wordpress-countdown-plugin/) to add some features.
+*   [Countdown Timer Demo](https://demo.wpdevart.com)
 
-### The features of WordPress Countdown Pro
+Our plugin has two versions: free and premium. Let's take a look at the features of both versions and compare them.
 
-*   **Ability to use Countdown with "Circle" buttons**
-*   **Ability to use Countdown with "Vertical Slider" buttons**
-*   **Ability to choose the Countdown text color**
-*   **Ability to choose the Countdown background color**
-*   **Ability to type the Countdown size**
-*   **Ability to type the Countdown border width**
-*   **Ability to type the Countdown border radius**
-*   **Ability to type the Countdown text font-size**
-*   **Ability to select the Countdown Font family**
-*   **39 awesome animation effects for Countdown timer**
-*   **Premium Support**
+### Free version Features
 
-### If you found any bug in our WordPress Countdown plugin or have a question contact us at support@wpdevart.com.
+*   **Unlimited countdown timers and themes**
+*   **Fully responsive on desktop, tablet and mobile**
+*   **Start and end date with an easy date & time picker**
+*   **About 100 time zones**
+*   **Before the timer starts: hide it, show text/HTML, or redirect to a URL**
+*   **After the timer expires: hide the countdown or show text/HTML**
+*   **Text/HTML above and below the countdown**
+*   **Fully customizable Standard design: colors, fonts, font sizes, padding, margin, borders, border radius and spacing**
+*   **Countdown width (px / %) and position (left / center / right)**
+*   **Your own labels for Days, Hours, Minutes and Seconds, or WordPress translation files**
+*   **Live preview while you edit a theme**
+*   **Ready-made "Classic B&W" theme**
+*   **WooCommerce countdown on all products or on a single product**
+*   **9 positions on the product page and 5 on shop / category pages**
+*   **Gutenberg block, Elementor widget, Classic Editor button, shortcode and sidebar widget**
+*   **Quick countdown: just pick an end date, no timer setup needed**
+*   **Old countdown shortcodes and widgets keep working**
+*   **Easy to install, user-friendly back-end**
 
-We recommend you to take a look for this useful plugins - [WordPress booking calendar](https://wordpress.org/plugins/booking-calendar), [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](https://wordpress.org/plugins/like-box), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page), [Facebook comments WordPress](https://wordpress.org/plugins/comments-from-facebook), [WordPress lightbox plugin](https://wordpress.org/plugins/lightbox-popup) .
+You can upgrade from the free version to [WordPress Countdown Premium](http://wpdevart.com/wordpress-countdown-plugin/) to gain access to all features.
 
-### The Best Offer From WpDevArt
+### Premium version features
 
-**You can check the best offer page here - [Best Price](http://wpdevart.com/the-best-offer-from-wpdevart)**
+*   **Count up timer**
+*   **4 designs: Standard, Vertical slider, Circle and Flip Clock**
+*   **40 ready-made themes (10 Standard + 10 Vertical + 10 Circle + 10 Flip)**
+*   **Evergreen countdown and evergreen count up (a personal timer for each visitor)**
+*   **Evergreen options: duration, restart immediately or after a delay, or expire daily at a set time**
+*   **Recurring countdown: restart after it ends, every X hours, daily, weekly (choose the days) or monthly**
+*   **Stop repeating never, after X times, or on a specific date**
+*   **After the timer expires: redirect to a URL, show a button, hide page content or reveal hidden content**
+*   **Choose which units to show, including weeks**
+*   **Fit on one row with responsive auto-scaling**
+*   **37 animation effects, for the whole countdown or for each element, or random**
+*   **Countdown popup**
+*   **Countdown sticky bar at the top or bottom of the page**
+*   **Display rules for the popup and sticky bar: pages, posts, categories, custom post types, taxonomies, front page, archives, search, 404 page, mobile / desktop, logged-in / logged-out visitors**
+*   **Circle and vertical slider styles, colors, fonts and animations for the old countdown widget and shortcode**
+*   **Premium support**
+*   **and much more...**
+
+➡ **[GET PREMIUM VERSION NOW!](https://wpdevart.com/wordpress-countdown-plugin/)**
+
+### WooCommerce Sales Countdown
+
+Nothing sells a limited-time offer like a clock that is running out. With the WooCommerce sales countdown you can add a timer to every product in your store at once, or pick a different timer and design for a single product. Show it in one of 9 places on the product page, such as next to the price or right above the Add to Cart button, and in 5 places on your shop and category pages. Use it for Black Friday and Cyber Monday, flash sales, daily deals, seasonal discounts or the last days of a product. The countdown is included in the free version.
+
+### Recurring Countdown Timer
+
+Some offers come back again and again, and a recurring countdown restarts by itself, so you set it up once and never touch it again. Restart the timer as soon as it ends, or run it every few hours with a pause in between. You can also run it every day between two times, on the weekdays you choose, or on a set day of each month. Stop the cycle after a number of repeats or on a specific date, or let it run forever. It's perfect for daily deals, weekly specials, happy hours, opening hours and regular live streams. Recurring countdowns are a Premium feature.
+
+### Count Up Timer
+
+Not every timer counts down. A count up timer shows how much time has passed since a date, so it's great for "open for 3 years", "last update 5 days ago", milestones, anniversaries, uptime and "days without an accident" counters. As with the countdown, you can show text, hide the timer or redirect visitors before the start date arrives. The count up timer is a Premium feature.
+
+### Evergreen Countdown Timer
+
+An evergreen countdown starts fresh for each visitor and is remembered in their browser, so every visitor gets their own deadline. Set the duration, for example 10 minutes, 24 hours or 3 days. Then choose what happens when it ends: restart right away, restart after a waiting period, or stay expired. You can also make it expire every day at a set time, such as midnight in the visitor's own time zone, for a natural "deal ends tonight" message. It works well on sales pages, webinar sign-ups, lead magnets and welcome offers. Evergreen countdown and count up are Premium features.
+
+### Flip Clock, Circle and Vertical Countdown Designs
+
+The free version gives you a clean Standard design where you control colors, fonts, sizes, borders and spacing, with a live preview while you edit. Premium adds three more styles: the classic Flip Clock with 3D flaps, a Circle design with animated progress rings, and a Vertical design with sliding digits. Start from 40 ready-made themes and adjust them to match your brand. Add one of 37 entrance animations, show weeks if your event is far away, and let the countdown shrink to fit on one row on small screens.
+
+### Countdown Popup and Sticky Bar
+
+Put your deadline where nobody can miss it. The countdown popup shows a timer with your title and message, and the sticky bar keeps a slim countdown at the top or bottom of every page with an optional close button. Both come with display rules: choose the pages, posts, categories, custom post types and archives where they appear, show them only on mobile or desktop, or only to logged-in or logged-out visitors. The sticky bar can also hide itself when the countdown ends. The popup and sticky bar are Premium features.
+
+### Countdown Timer for Gutenberg, Elementor and Any Theme
+
+Add a countdown the way you already build pages: with the Gutenberg block, the Elementor widget, the Classic Editor button, a shortcode, or the sidebar widget. Pick a saved timer and theme, or use "Quick Date" mode and just choose an end date. Each timer has its own time zone, so the deadline is correct wherever your visitors are. Labels can be your own words or come from WordPress translation files. Holiday countdowns for Christmas, Halloween or New Year, product launches, webinars, concerts, registration deadlines, coming soon pages: it's all a few clicks away.
+
+**If you find a bug in our plugin or have a question, please contact us at support@wpdevart.com.**
+
+With the WpDevArt Countdown plugin, you can create a wide variety of themed and purpose-driven timers tailored to different occasions and campaigns. This includes festive countdowns for major holidays like Christmas, Halloween, and New Year’s, as well as promotional timers for sales events such as Black Friday or limited-time discounts. It’s equally effective for event-based countdowns like product launches, webinars, concerts, or registration deadlines. Users can also build evergreen timers for ongoing offers, personal milestone countdowns (birthdays, anniversaries), and even daily or weekly recurring timers. With full customization options, each countdown can be styled to match the mood of the occasion—whether it’s a festive holiday theme, a high-energy sales campaign, or a clean, professional event reminder.
+
+### Our Countdown old version:
+
+https://www.youtube.com/watch?v=fiTP-j8J1S4
 
 == Installation ==
 
-### First download the WordPress Countdown plugin ZIP file.  
-
-Installing the **WordPress Countdown plugin**   
+### First download our plugin ZIP file.  
 
 1. Log in to your administration panel.   
 2. Go to Plugins page, click on Add New, then click "Upload Plugin" .    
-3. Then click "Choose file" then select the WordPress Countdown plugin zip file. 
-4. Install and activate our WordPress Countdown plugin.     
-5. You can add Countdown timer from your pages/posts and widgets.
+3. Then click "Choose file" then select the plugin zip file. 
+4. Install and activate our plugin.     
 	  
-That's all, now you can create and insert Countdown timers into your pages/posts and widgets. If any problem occurs, contact us at [support@wpdevart.com](mailto:support@wpdevart.com).
-
-Also, we recommend you to take a look for this useful plugins - [WordPress booking calendar](https://wordpress.org/plugins/booking-calendar), [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](https://wordpress.org/plugins/like-box), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page), [Facebook comments WordPress](https://wordpress.org/plugins/comments-from-facebook), [WordPress lightbox plugin](https://wordpress.org/plugins/lightbox-popup) .
-
-### The Best Offer From WpDevArt
-
-**You can check the best offer page here - [Best Price](http://wpdevart.com/the-best-offer-from-wpdevart)**
+That's it, now you can use it on your website. If you have any problems, contact us at: [support@wpdevart.com](mailto:support@wpdevart.com).
 
 == Frequently Asked Questions ==
 
-Our WordPress Countdown plugin is user friendly, but here you can see some frequently asked questions that can help you.
+Our plugin is easy to use, but here you can find some frequently asked questions that might help you.
 
-= How can I insert Countdown timer into my pages/posts =
+= How can I insert it into my pages/posts =
 
-After you installed the Countdown plugin you can go to your pages/posts and just click on Countdown shortcode button and add Countdown timer for your pages/posts.
+Once you install the plugin, you can go to your pages/posts and add it using the Gutenberg block, Elementor widget, or the classic editor.
 
-= How can I add Countdown timer into my sidebars =
+= How can I add it into my sidebars =
 
-After you installed the plugin you need to check your widgets page(Appearance>Widgets) and then drag and drop "WordPress Countdown plugin" widget into your sidebar.
-After that set the Countdown timer options. Now your Countdown widget is ready.
+After you installed the plugin you need to check your widgets page and then drag and drop our plugin widget into your sidebar.
 
-= Can I select the expire date of Countdown timer from calendar =
+= Can I select the expire date from calendar =
 
-Yes dear user, you can use our date picker from calendar.
+Yes, you can use our date picker from calendar.
+
+= Can I use it in Popup =
+
+The popup feature is only available in the premium version and is not available in the free version.
+
+= Can I use the Sticky Bar feature =
+
+The Sticky Bar feature is only available in the premium.
+
+= I select date using date picker but it doesn't show the correct time that left =
+
+The plugin use the website server time, that's why you see other time in front end, you can just insert the time you need if your website server time is not correct for you.
+
+= I Have troubles with circle view =
+
+Contact us at support@wpdevart.com and we will fix it. Typically the issue is related to your jQuery version or a conflict with your plugins.
 
 = What files I need to upload for installing the plugin =
 
-You need to select the .zip file only, there is no need to extract the zip file, just upload it
+You need to select the .zip file. There is no need to extract the zip file, just upload it.
 
-= I purchased the pro version, but didn't download the pro file =
+= I bought the premium version, but I didn't receive it. =
 
-Contact us at support@wpdevart.com and we will send you the pro version.
+Contact us at support@wpdevart.com and we will send you the premium version.
 
-= The pro version is one time pay or not =
+= The premium version is paid for one-time or annually =
 
-Yes dear users, you need to pay only one time for our pro version.
-
-Dear users, we also recommend you to take a look for this useful plugins - [WordPress booking calendar](https://wordpress.org/plugins/booking-calendar), [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](https://wordpress.org/plugins/like-box), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page), [Facebook comments WordPress](https://wordpress.org/plugins/comments-from-facebook), [WordPress lightbox plugin](https://wordpress.org/plugins/lightbox-popup) .
-
-### The Best Offer From WpDevArt
-
-**You can check the best offer page here - [Best Price](http://wpdevart.com/the-best-offer-from-wpdevart)**
+This is a one-time payment, so you only need to pay once.
 
 == Screenshots ==
 
-1.  **WordPress Countdown** Front-end    
-2.  **WordPress Countdown** Front-end       
-3.  **WordPress Countdown** Back-end     
-4.  **WordPress Countdown** Back-end
-5.  **WordPress Countdown** Back-end 
+1.  Front-end    
+2.  Front-end       
+3.  Back-end     
+4.  Back-end
+5.  Back-end 
 
 == Changelog ==
 
-= 1.0.0 =
+= 3.1.1 =
 
-*  Initial version.
+*  Fixed a styling bug.
+*  Fixed: WooCommerce "Set product out of stock" after the countdown expires now works.
 
-= 1.0.1 =
+= 3.1.0 =
 
-*  Bug fixed on version 1.0.1 .
+*  Security fix: the [wpdevart_countdown] shortcode attributes (including redirect_url) and the old Countdown widget settings are now sanitized and escaped before they are printed into the page (CVE-2026-16495).
+*  Security hardening: timer redirect and button URLs only accept real URLs, the old Countdown widget settings form, the theme preview and the Classic editor button now escape their values, the WooCommerce "out of stock" request is checked against the timer's real end, and the old plugin files can no longer be opened directly.
 
-= 1.0.2 =
+= 3.0.1 =
+
+*  Minor changes
+
+= 3.0.0 =
+
+*  Many great features have been added
+
+= 2.7.9 =
+
+*  Admin UI changes.
+
+= 2.7.8 =
+
+*  Security bug fixed.
+
+= 2.7.7 =
+
+*  Code improved.
+
+= 2.7.6 =
+
+*  Tested.
+
+= 2.7.5 =
 
 *  Bug fixed.
 
-= 1.0.3 =
-
-*  Bug fixed on version 1.0.3 .
-
-= 1.0.6 =
-
-*  Added featured plugin .
-
-= 1.0.7 =
+= 2.7.4 =
 
 *  Bug fixed.
 
-= 1.0.8 =
+= 2.7.3 =
 
-*  Edit comments for developers.
+*  Bugs fixed.
 
-= 1.0.9 =
+= 2.7.2 =
 
-*  Edit some comments in code.
+*  Bug fixed.
 
-= 1.1.0 =
+= 2.7.1 =
 
-*  Made some corrections.
+*  Added new translation files.
 
-= 1.1.1 =
+= 2.7.0 =
 
-*  Edited some text.
+*  Added new translation files.
 
-= 1.1.2 =
+= 2.6.9 =
 
-*  Made some corrections.
+*  Removed a featured plugin from the list.
 
-= 1.1.3 =
+= 2.6.8 =
 
-*  Edit some scripts.
+*  Added a new language files.
 
-= 1.1.4 =
+= 2.6.7 =
 
-*  Made changes.
+*  New language added - Sindhi.
 
-= 1.1.5 =
+= 2.6.6 =
 
-*  Fixed notices.
+*  New language added.
 
-= 1.1.6 =
+= 2.6.5 =
 
-*  Edit some scripts.
+*  New language added - Telugu.
 
-= 1.1.7 =
+= 2.6.4 =
+
+*  New language added.
+
+= 2.6.3 =
+
+*  Added a new language - Indonesian.
+
+= 2.6.2 =
+
+*  Added a new language.
+
+= 2.6.1 =
+
+*  Added a new language - Icelandic.
+
+= 2.6.0 =
+
+*  Added a new language - Esperanto.
+
+= 2.5.9 =
+
+*  Added a new language.
+
+= 2.5.8 =
+
+*  Added a new language - Corsican.
+
+= 2.5.7 =
+
+*  Added a new language.
+
+= 2.5.6 =
+
+*  Added a new language - Frisian.
+
+= 2.5.5 =
+
+*  Added a new language.
+
+= 2.5.4 =
+
+*  New language added.
+
+= 2.5.3 =
+
+*  New language added - Gujarati.
+
+= 2.5.2 =
+
+*  New language added - Estonian.
+
+= 2.5.1 =
+
+*  New language added.
+
+= 2.5.0 =
+
+*  Added a new language - Czech.
+
+= 2.4.9 =
+
+*  Changed some styles.
+
+= 2.4.8 =
+
+*  Added a new language - Korean.
+
+= 2.4.7 =
+
+*  New translation language added.
+
+= 2.4.6 =
+
+*  Changed a featured plugin icon design.
+
+= 2.4.5 =
+
+*  Added new language - Latvian.
+
+= 2.4.4 =
+
+*  Added new language.
+
+= 2.4.3 =
+
+*  Changed the font styles of the featured plugins page.
+
+= 2.4.2 =
+
+*  Added new translation language.
+
+= 2.4.1 =
+
+*  Added new language.
+
+= 2.4.0 =
+
+*  Fixed a style issue in the admin panel.
+
+= 2.3.9 =
+
+*  Added new language - Catalan.
+
+= 2.3.8 =
+
+*  Added new language - Armenian.
+
+= 2.3.7 =
+
+*  Added new language translation files.
+
+= 2.3.6 =
+
+*  Added new language - Macedonian.
+
+= 2.3.5 =
+
+*  Added new translation language - Danish.
+
+= 2.3.4 =
+
+*  Changed the featured plugins page styles.
+
+= 2.3.3 =
+
+*  Added new icons for featured plugins.
+
+= 2.3.2 =
+
+*  Added new language.
+
+= 2.3.1 =
+
+*  Duplicate page plugin added to the featured plugins list.
+
+= 2.3.0 =
+
+*  New translation language files added.
+
+= 2.2.9 =
+
+*  Added new translation language files.
+
+= 2.2.8 =
+
+*  Added another featured plugin.
+
+= 2.2.7 =
+
+*  Added an organization chart plugin to the featured plugins list.
+
+= 2.2.6 =
+
+*  Added translation languages.
+
+= 2.2.5 =
+
+*  Fix the admin menu texts.
+
+= 2.2.4 =
+
+*  Change the option name.
+
+= 2.2.3 =
+
+*  Made some changes in code.
+
+= 2.2.2 =
+
+*  Added icons.
+
+= 2.2.1 =
+
+*  Changed admin menu icons.
+
+= 2.2.0 =
+
+*  Edit parameters.
+
+
+= 2.1.9 =
+
+*  Changed some default parameters.
+
+= 2.1.8 =
+
+*  Added some code comments.
+
+= 2.1.7 =
+
+*  Changed the Countdown timer text color status.
+
+= 2.1.6 =
+
+*  Added new support URL.
+
+= 2.1.5 =
+
+*  Added new functionality - Redirect.
+
+= 2.1.4 =
+
+*  Bug fixed.
+
+= 2.1.3 =
+
+*  Changed featured plugins list.
+
+= 2.1.2 =
+
+*  Added featured plugin.
+
+= 2.1.1 =
+
+*  Edit plugin admin panel.
+
+= 2.1.0 =
+
+*  Added new option for mobile devices.
+
+= 2.0.9 =
+
+*  Change featured plugin information.
+
+= 2.0.8 =
+
+*  Made some changes in code.
+
+= 2.0.7 =
+
+*  Added comment for developers.
+
+= 2.0.6 =
+
+*  Changed some default parameters.
+
+= 2.0.5 =
+
+*  Fixed warning.
+
+= 2.0.4 =
+
+*  Edited some code.
+
+= 2.0.3 =
+
+*  Changed the expire time.
+
+= 2.0.2 =
+
+*  Fixed bug in 5.0.1.
+
+= 2.0.1 =
+
+*  Integrated Gutenberg editor.
+
+= 1.8.7 =
+
+*  Changed featured plugins text in admin menu.
+
+= 1.8.0 =
+
+*  Added featured plugin icons and text.
+
+= 1.7.9 =
+
+*  Added new featured plugin.
+
+= 1.7.8 =
+
+*  Added comments for fuctions.
+
+= 1.7.7 =
+
+*  Added descriptions for some functions.
+
+= 1.7.6 =
+
+*  Edited standard position styles.
+
+= 1.7.5 =
+
+*  Edited install database(expire time).
+
+= 1.7.4 =
+
+*  Edit function descriptions.
+
+= 1.7.3 =
+
+*  Edited admin options and install database.
+
+= 1.7.2 =
+
+*  Edit expire time.
+
+= 1.7.1 =
+
+*  Edited admin option descriptions.
+
+= 1.7.0 =
+
+*  Edit comments.
+
+= 1.6.9 =
+
+*  Edit expire time.
+
+= 1.6.8 =
+
+*  Made changes in install database.
+
+= 1.6.7 =
+
+*  Made changes in code.
+
+= 1.6.6 =
+
+*  Date picker bug fixed.
+
+= 1.6.5 =
+
+*  Added new comments to the code.
+
+= 1.6.4 =
+
+*  Edited admin option descriptions.
+
+= 1.6.3 =
+
+*  Made changes in install database.
+
+= 1.6.2 =
+
+*  Fixed issues with date picker.
+
+= 1.6.1 =
 
 *  Added new featured plugin to the list.
 
-= 1.1.8 =
+= 1.6.0 =
 
-*  Added another new featured plugin.
+*  Made changes in code comments.
 
-= 1.1.9 =
+= 1.5.9 =
 
-*  Fixed notices.
+*  Made changes in code.
 
-= 1.2.0 =
+= 1.5.8 =
 
-*  Some changes.
+*  Edited comments in code.
 
-= 1.2.1 =
+= 1.5.7 =
 
-*  Bug fixed.
+*  Added pro version url in menu.
 
-= 1.2.2 =
+= 1.5.6 =
 
-*  Added date picker.
+*  Edit comments.
 
-= 1.2.3 =
+= 1.5.5 =
 
-*  Added some files for date picker.
+*  Changed install database options.
 
-= 1.2.4 =
+= 1.5.4 =
 
-*  Edit option text in admin menu.
+*  Changed some otions.
 
-= 1.2.5 =
+= 1.5.3 =
 
-*  Edit admin menu options.
+*  Fixed issues.
 
-= 1.2.6 =
+= 1.5.2 =
 
-*  Edit admin options.
+*  Edited code comments.
 
-= 1.2.7 =
-
-*  Fixed spelling mistake.
-
-= 1.2.8 =
-
-*  Corrected mistakes.
-
-= 1.2.9 =
-
-*  Change some texts in code.
-
-= 1.3.0 =
-
-*  Change some admin options.
-
-= 1.3.1 =
-
-*  Edit admin options.
-
-= 1.3.2 =
+= 1.5.1 =
 
 *  Fixed notices.
 
-= 1.3.3 =
-
-*  Edit admin options.
-
-= 1.3.4 =
-
-*  Edit fatured plugins list.
-
-= 1.3.5 =
-
-*  Fixed notices.
-
-= 1.3.6 =
-
-*  Change some texts.
-
-= 1.3.7 =
+= 1.5.0 =
 
 *  Made some changes.
 
-= 1.3.8 =
+= 1.4.9 =
 
 *  Fixed notices.
 
-= 1.3.9 =
-
-*  Edit featured plugins texts.
-
-= 1.4.0 =
-
-*  Edit admin options.
-
-= 1.4.1 =
+= 1.4.8 =
 
 *  Change some texts.
 
-= 1.4.2 =
+= 1.4.7 =
 
-*  Edit menu options.
+*  Edit some options.
 
-= 1.4.3 =
+= 1.4.6 =
+
+*  Edit admin menu descriptions.
+
+= 1.4.5 =
 
 *  Fixed notices.
 
@@ -303,61 +661,184 @@ Dear users, we also recommend you to take a look for this useful plugins - [Word
 
 *  Edit admin options.
 
-= 1.4.5 =
+= 1.4.3 =
 
 *  Fixed notices.
 
-= 1.4.6 =
+= 1.4.2 =
 
-*  Edit admin menu descriptions.
+*  Edit menu options.
 
-= 1.4.7 =
-
-*  Edit some options.
-
-= 1.4.8 =
+= 1.4.1 =
 
 *  Change some texts.
 
-= 1.4.9 =
+= 1.4.0 =
+
+*  Edit admin options.
+
+= 1.3.9 =
+
+*  Edit featured plugins texts.
+
+= 1.3.8 =
 
 *  Fixed notices.
 
-== Wordpress Countdown step by step guide ==
+= 1.3.7 =
 
-### WordPress Countdown plugin options
+*  Made some changes.
 
-*   Day field text - Type here text for Day field.
-*   Hour field text - Type here text for Hour field.
-*   Minute field text - Type here text for Minute field.
-*   Second field text - Type here text for Second field.
-*   Countdown expire time - Type the Countdown expire time.
-*   After Countdown expired - Select the action after Countdown time expired.
-*   Message after countdown expired - Type the message after countdown expired. 
-*   Countdown timer position - Select the Countdown position.
-*   Distance from top - Type the Countdown distance from top.
-*   Distance from bottom - Type the Countdown distance from bottom.
-*   Countdown timer Buttons type - Select the Countdown buttons type.
-*   Countdown timer text color - Choose the Countdown text color.
-*   Countdown timer background color - Choose the Countdown background color.
-*   Countdown timer Size - Type the Countdown size.
-*   Countdown timer border width - Type the Countdown border width.
-*   Countdown timer border radius - Type the Countdown border radius.
-*   Countdown timer font-size - Type the Countdown texts font-size.
-*   Countdown timer Font family - Choose the Countdown Font family.
-*   Countdown animation type - Choose the Countdown animation type you need.
+= 1.3.6 =
 
-### Adding WordPress Countdown timer in your pages, posts
+*  Change some texts.
 
-After installation activate the plugin, then go to your pages, posts and just click on Countdown shortcode button and add Countdown timer for your pages/posts.
+= 1.3.5 =
 
-### Adding WordPress Countdown timer to your sidebar
+*  Fixed notices.
 
-After installation activate the plugin, then check your widgets page(Appearance>Widgets) and then drag and drop "WordPress Countdown plugin" widget into your sidebar.
-After that set your Countdown timer options. That's all.
+= 1.3.4 =
 
-### The Best Offer From WpDevArt
+*  Edit fatured plugins list.
 
-**You can check the best offer page here - [Best Price](http://wpdevart.com/the-best-offer-from-wpdevart)**
+= 1.3.3 =
 
-We recommend you to take a look for this useful plugins - [WordPress booking calendar](https://wordpress.org/plugins/booking-calendar), [WordPress Poll plugin](https://wordpress.org/plugins/polls-widget/), [WordPress Facebook like box](https://wordpress.org/plugins/like-box), [WordPress YouTube](https://wordpress.org/plugins/youtube-video-player), [WordPress Coming soon plugin](https://wordpress.org/plugins/coming-soon-page), [Facebook comments WordPress](https://wordpress.org/plugins/comments-from-facebook), [WordPress lightbox plugin](https://wordpress.org/plugins/lightbox-popup) .
+*  Edit admin options.
+
+= 1.3.2 =
+
+*  Fixed notices.
+
+= 1.3.1 =
+
+*  Edit admin options.
+
+= 1.3.0 =
+
+*  Change some admin options.
+
+= 1.2.9 =
+
+*  Change some texts in code.
+
+= 1.2.8 =
+
+*  Corrected mistakes.
+
+= 1.2.7 =
+
+*  Fixed spelling mistake.
+
+= 1.2.6 =
+
+*  Edit admin options.
+
+= 1.2.5 =
+
+*  Edit admin menu options.
+
+= 1.2.4 =
+
+*  Edit option text in admin menu.
+
+= 1.2.3 =
+
+*  Added some files for date picker.
+
+= 1.2.2 =
+
+*  Added date picker.
+
+= 1.2.1 =
+
+*  Bug fixed.
+
+= 1.2.0 =
+
+*  Some changes.
+
+= 1.1.9 =
+
+*  Fixed notices.
+
+= 1.1.8 =
+
+*  Added another new featured plugin.
+
+= 1.1.7 =
+
+*  Added new featured plugin to the list.
+
+= 1.1.6 =
+
+*  Edit some scripts.
+
+= 1.1.5 =
+
+*  Fixed notices.
+
+= 1.1.4 =
+
+*  Made changes.
+
+= 1.1.3 =
+
+*  Edit some scripts.
+
+= 1.1.2 =
+
+*  Made some corrections in plugin code.
+
+= 1.1.1 =
+
+*  Edited some text.
+
+= 1.1.0 =
+
+*  Made some corrections.
+
+= 1.0.9 =
+
+*  Edit some comments in code.
+
+= 1.0.8 =
+
+*  Edit comments for developers.
+
+= 1.0.7 =
+
+*  Bug fixed.
+
+= 1.0.6 =
+
+*  Added featured plugin.
+
+= 1.0.3 =
+
+*  Counter Bug fixed on version 1.0.3.
+
+= 1.0.2 =
+
+*  Bug fixed.
+
+= 1.0.1 =
+
+*  Bug fixed on version 1.0.1.
+
+= 1.0.0 =
+
+*  Initial version.
+
+== Step by step guide ==
+
+### Adding a countdown timer to your website's pages and posts
+
+After installation, activate the plugin, then go to your pages or posts and simply click our plugin's shortcode button to add it to your pages or posts.
+
+If you are using Gutenberg, search for WpDevArt Countdown and use one of the two blocks.
+
+If you are using Elementor, then you need to search for our countdown widget.
+
+### Adding a countdown widget to your site's sidebar
+
+After installation, activate the plugin, then go to the widgets page (Appearance > Widgets) and drag our plugin's widget to your sidebar. Then select a timer and theme.
